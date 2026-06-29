@@ -1,0 +1,357 @@
+ ولا تسبب الحساسية"],
+    reason: "تضمن نوماً هادئاً وعميقاً، وتحمي البشرة والعضلات من الضغط المستمر، مما يرفع من جودة النوم."
+  },
+  { 
+    id: 105, 
+    name: "وسادة طبية لدعم أسفل الظهر", 
+    link: "https://amzn.to/4a8vv52?tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1628144613271-e945c1103c81?w=800&q=80", 
+    desc: "وسادة تقويمية مصممة بعناية فائقة لتوفير دعم استثنائي للمنطقة القطنية وأسفل الظهر أثناء الجلوس، مما يخفف من الآلام والتوتر العضلي.",
+    features: ["تصميم هندسي يتوافق مع انحناءات العمود الفقري", "مادة مرنة تتشكل مع الجسم لراحة أطول", "حزام تثبيت مرن يناسب معظم الكراسي"],
+    reason: "مهمة جداً للوقاية من آلام الظهر المزمنة وتحسين وضعية الجلوس لفترات طويلة، سواء في المنزل أو السيارة."
+  },
+  { 
+    id: 106, 
+    name: "مقابض أمان ومساند لدورة المياه", 
+    link: "https://amzn.to/3QCW7V9?tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&q=80", 
+    desc: "نظام مقابض أمان متين ومقاوم للانزلاق يثبت بسهولة في الحمام لتوفير نقطة ارتكاز قوية تساعد كبار السن على الحركة بأمان وثبات تام.",
+    features: ["هيكل معدني قوي مقاوم للصدأ", "سطح محكم لمنع انزلاق اليدين حتى عند البلل", "قدرة تحمل عالية لضمان السلامة"],
+    reason: "يعتبر خط الدفاع الأول للوقاية من الانزلاقات والسقوط في الأماكن الرطبة، ويوفر بيئة آمنة تماماً."
+  },
+  { 
+    id: 107, 
+    name: "عكاز مشي متطور وخفيف الوزن", 
+    link: "https://amzn.to/4uQgrQT?tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1516962215378-7fa2e137ae93?w=800&q=80", 
+    desc: "عكاز طبي بتصميم ذكي مصنوع من سبائك الألومنيوم الخفيفة، مزود بقاعدة رباعية مانعة للانزلاق وإضاءة مدمجة لتسهيل الحركة في الأماكن المظلمة.",
+    features: ["قاعدة محورية عريضة تتكيف مع مختلف الأسطح", "مقبض مريح مصمم هندسياً لتقليل الضغط على الرسغ", "قابلية الطي وتعديل الطول بسهولة"],
+    reason: "يمنح الثقة التامة والثبات أثناء المشي في جميع الأوقات، ويعتبر رفيقاً مثالياً لضمان حرية الحركة للأهل."
+  },
+  { 
+    id: 108, 
+    name: "ساعة ذكية للمراقبة الصحية وإنذار الطوارئ", 
+    link: "https://amzn.to/4w3GdCd?tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80", 
+    desc: "ساعة معصم متطورة وأنيقة تقوم بتتبع العلامات الحيوية مثل معدل النبض ونسبة الأكسجين، مع زر طوارئ (SOS) مخصص للاتصال الفوري بالأبناء عند الحاجة.",
+    features: ["تتبع ذكي ومستمر للعلامات الحيوية", "زر اتصال طوارئ واضح وسريع الاستجابة", "شاشة واضحة الأرقام ومقاومة للماء"],
+    reason: "تعتبر وسيلة اتصال موثوقة ومريحة تضمن لك الاطمئنان على صحة وسلامة والديك على مدار الساعة."
+  },
+  { 
+    id: 109, 
+    name: "منظم أدوية إلكتروني ناطق", 
+    link: "https://amzn.to/3Smhnz1?tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=800&q=80", 
+    desc: "حافظة أدوية ذكية مزودة بمؤقت إنذار وتنبيهات صوتية ومرئية لتذكير كبار السن بمواعيد أخذ الجرعات الدوائية بدقة تامة وبدون أي تعقيد.",
+    features: ["تنبيهات صوتية عالية وواضحة وإضاءة ملفتة", "أقسام واسعة تكفي للأدوية اليومية والأسبوعية", "شاشة إلكترونية لضبط المواعيد بدقة"],
+    reason: "يمنع نسيان الأدوية أو أخذ جرعات مضاعفة، وهو الحل الجذري لتنظيم الجدول العلاجي اليومي بكل طمأنينة."
+  },
+  { 
+    id: 110, 
+    name: "حذاء طبي مريح لدعم وتقويم القدم", 
+    link: "https://amzn.to/4uNyxCW?tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1538329972958-465d6d2144ed?w=800&q=80", 
+    desc: "حذاء صُمم بعناية لتوفير مساحة راحة للقدمين، مع نعل داخلي ماص للصدمات يدعم قوس القدم ويخفف من آلام الكعب والمفاصل أثناء المشي.",
+    features: ["خامات خفيفة الوزن تسمح بتهوية القدم", "تصميم سهل الارتداء والخلع بدون أربطة معقدة", "نعل خارجي مضاد للانزلاق لحركة آمنة"],
+    reason: "يحفز على الحركة والمشي براحة تامة، ويحمي الأقدام الحساسة لكبار السن من التعب والإرهاق."
+  },
+  { 
+    id: 111, 
+    name: "جهاز تدفئة كهربائي آمن ومريح", 
+    link: "https://amzn.to/3QXgdcK?tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1518614900918-6395b0bd822b?w=800&q=80", 
+    desc: "نظام تدفئة موضعي آمن ومصمم خصيصاً ليمنح الدفء والراحة الفورية، مزود بمستشعرات حرارية تفصل تلقائياً لتوفير أقصى معايير السلامة.",
+    features: ["تحكم دقيق بدرجات الحرارة لضمان الراحة", "خاصية الإغلاق التلقائي لحماية مضاعفة", "نسيج ناعم وفاخر يبعث على الاسترخاء"],
+    reason: "يساعد في توفير الدفء وتخفيف التيبس الصباحي، مما يجعله هدية شتوية لا غنى عنها."
+  },
+  { 
+    id: 112, 
+    name: "منتج عناية وتخفيف للآلام", 
+    link: "https://www.amazon.com/dp/B0H1CR8V47?tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?w=800&q=80", 
+    desc: "منتج متميز تم اختياره بعناية ضمن تشكيلة بر الوالدين لتقديم أفضل رعاية ودعم، يساعد على تحسين جودة الحياة اليومية.",
+    features: ["خامات عالية الجودة وتصميم متين", "سهل الاستخدام ومناسب للاحتياجات اليومية", "مصمم لراحة وسلامة كبار السن"],
+    reason: "خيار رائع وعملي لتعزيز الراحة وتلبية الاحتياجات الصحية لكبار السن."
+  },
+  { 
+    id: 114, 
+    name: "أداة دعم وراحة متقدمة", 
+    link: "https://www.amazon.com/dp/B0DKTTWYJJ?th=1&language=ar_AE&tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=800&q=80", 
+    desc: "إضافة قيّمة إلى مجموعة منتجات بر الوالدين، تقدم حلولاً عملية وتصميمًا مبتكرًا لتسهيل حياة كبار السن وراحتهم.",
+    features: ["استخدام آمن وموثوق", "مناسب للاستخدام المنزلي اليومي", "سهل التخزين والتركيب"],
+    reason: "هدية مثالية للتعبير عن الاهتمام والحب من خلال توفير منتج مفيد وعملي."
+  },
+  { 
+    id: 115, 
+    name: "جهاز رعاية وتسهيل الحركة", 
+    link: "https://www.amazon.com/dp/B0GV3NR8GX?language=ar_AE&tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1584308666744-24d5e478eb04?w=800&q=80", 
+    desc: "منتج أساسي مصمم لتلبية احتياجات كبار السن وتوفير الحماية الإضافية، يجمع بين الجودة العالية والكفاءة في الاستخدام.",
+    features: ["تقنية حديثة لراحة أكبر", "مواصفات تلائم الاستخدام المستمر", "مريح وعملي لجميع الأوقات"],
+    reason: "يسهم في تعزيز الاستقلالية وتقليل المجهود المبذول في المهام اليومية."
+  },
+  { 
+    id: 116, 
+    name: "مستلزمات العناية اليومية الشاملة", 
+    link: "https://www.amazon.com/dp/B0FVRF5JMJ?language=ar_AE&tag=ankj320-20", 
+    image: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=800&q=80", 
+    desc: "يُعتبر من المنتجات المميزة التي تهدف إلى توفير الراحة القصوى والاطمئنان، صُنع خصيصًا ليرافق كبار السن في روتينهم اليومي.",
+    features: ["مواد آمنة ولطيفة على البشرة", "تصميم عصري يلبي الاحتياجات الخاصة", "كفاءة عالية وعمر افتراضي طويل"],
+    reason: "اختيار موفّق لضمان جودة حياة أفضل لكبار السن وإدخال السعادة لقلوبهم."
+  }];
+        const carProducts = [{ id: 201, name: "منتج سيارات مميز 1", link: "https://amzn.to/43PeM2X?tag=ankj320-20", image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80", desc: "أضف لمسة من الفخامة والراحة لسيارتك مع هذا المنتج العملي والمميز.", features: ["جودة ممتازة", "عملي جداً", "تصميم عصري"], reason: "يحسن من تجربة القيادة بشكل ملحوظ." },
+  { id: 202, name: "منتج سيارات مميز 2", link: "https://amzn.to/4gy1Rdg?tag=ankj320-20", image: "https://images.unsplash.com/photo-1489824904114-8b156312ea08?w=800&q=80", desc: "أداة ضرورية لكل سيارة، مصممة بعناية لتلبي احتياجاتك اليومية على الطريق.", features: ["سهل الاستخدام", "متين", "مناسب للرحلات"], reason: "يعتبر إضافة ضرورية لسيارتك." },
+  { id: 203, name: "منتج سيارات مميز 3", link: "https://amzn.to/43OaARa?tag=ankj320-20", image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&q=80", desc: "تمتع برحلات آمنة ومريحة مع هذا المنتج المصمم خصيصاً للسيارات الحديثة.", features: ["أداء عالي", "موثوقية", "سهل التركيب"], reason: "يزيد من أمان وراحة الركاب." },
+  { id: 204, name: "منتج سيارات مميز 4", link: "https://amzn.to/3Sm6ahU?tag=ankj320-20", image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800&q=80", desc: "خيار مثالي لمحبي السيارات الذين يبحثون عن التميز والعملية في نفس الوقت.", features: ["تصميم مدمج", "فعال", "مواد متينة"], reason: "يوفر حلاً ذكياً لمشاكل يومية." },
+  { id: 205, name: "منتج سيارات مميز 5", link: "https://amzn.to/4b0Yp7g?tag=ankj320-20", image: "https://images.unsplash.com/photo-1503376712614-75ebcebd7055?w=800&q=80", desc: "استثمر في راحة سيارتك مع هذا الملحق الرائع الذي يجمع بين الجودة والسعر المناسب.", features: ["قيمة ممتازة", "عمر طويل", "متعدد الاستخدامات"], reason: "يضيف طابعاً شخصياً وعملياً للسيارة." },
+  { id: 206, name: "منتج سيارات مميز 6", link: "https://amzn.to/4wmU7Qf?tag=ankj320-20", image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80", desc: "احرص على اقتناء هذا المنتج الذي سيجعل تجربة القيادة أكثر سلاسة ومتعة.", features: ["مبتكر", "آمن", "سلس الاستخدام"], reason: "يعتبر من أفضل الخيارات في فئته." },
+  { id: 207, name: "منتج سيارات مميز 7", link: "https://amzn.to/4oCH6PC?tag=ankj320-20", image: "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=800&q=80", desc: "تصميم أنيق ومواصفات تقنية ممتازة تجعله الاختيار الأول لعشاق العناية بالسيارات.", features: ["أنيق", "تقنية حديثة", "سهل التنظيف"], reason: "يرفع من مستوى التجهيزات في سيارتك." },
+  { id: 208, name: "منتج سيارات مميز 8", link: "https://amzn.to/4vrNxYu?tag=ankj320-20", image: "https://images.unsplash.com/photo-1501066927591-314112b5eaed?w=800&q=80", desc: "لا تفوت فرصة الحصول على هذا الملحق الذي أثبت كفاءته العالية في الاستخدام اليومي.", features: ["كفاءة عالية", "مجرب وموثوق", "تصميم عملي"], reason: "يلبي احتياجاتك بفعالية كبيرة." },
+  { id: 209, name: "منتج سيارات مميز 9", link: "https://amzn.to/4vGTpgN?tag=ankj320-20", image: "https://images.unsplash.com/photo-1600705662369-026857f1edac?w=800&q=80", desc: "منتج رائع يجمع بين المظهر الجذاب والوظائف المتعددة لخدمة أصحاب السيارات.", features: ["مظهر جذاب", "وظائف متعددة", "تركيب سريع"], reason: "يضيف لمسة جمالية ووظيفية ممتازة." },
+  { id: 210, name: "منتج سيارات مميز 10", link: "https://amzn.to/4uQW9a1?tag=ankj320-20", image: "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80", desc: "الرفيق المثالي لسيارتك في كل رحلة، مع ضمان الجودة العالية والأداء الاستثنائي.", features: ["أداء استثنائي", "ضمان جودة", "مريح"], reason: "يحافظ على راحة الركاب وسائق السيارة." }];
+        const icons = {
+            home: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
+            heart: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
+            shield: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>',
+            car: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>',
+            download: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>',
+            share: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>',
+            shoppingCart: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>',
+            check: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>',
+            upload: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>',
+            x: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>'
+        };
+        let activeTab = "home";
+        let productImages = {};
+        function chunkArray(arr, size) {
+            const chunked = [];
+            for (let i = 0; i < arr.length; i += size) {
+                chunked.push(arr.slice(i, i + size));
+            }
+            return chunked;
+        }
+        function handleImageUpload(id, input) {
+            const file = input.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    productImages[id] = e.target.result;
+                    render();
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+        function exportPDF() {
+            window.print();
+        }
+        function exportHTML() {
+            const documentClone = document.documentElement.cloneNode(true);
+            const noPrintElements = documentClone.querySelectorAll(".print\\:hidden");
+            noPrintElements.forEach(el => el.remove());
+            const htmlContent = "<!DOCTYPE html>\n" + documentClone.outerHTML;
+            const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "CH-FILTER-Magazine.html";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+        function share() {
+            if (navigator.share) {
+                navigator.share({
+                    title: "مجلة الصحة والتوافق الزوجي",
+                    text: "دليلك لاختيارات آمنة، مبتكرة، ومثبتة الفعالية",
+                    url: window.location.href,
+                }).catch(console.error);
+            } else {
+                alert("عذراً، متصفحك لا يدعم خاصية المشاركة المباشرة.");
+            }
+        }
+        function setTab(tab) {
+            if (tab === "health") {
+                document.getElementById("passwordModal").style.display = "flex";
+            } else {
+                activeTab = tab;
+                render();
+            }
+        }
+        function submitPassword(e) {
+            e.preventDefault();
+            const val = document.getElementById("passwordInput").value;
+            if (val === "*12*") {
+                activeTab = "health";
+                closePasswordModal();
+                render();
+            } else {
+                document.getElementById("passwordError").style.display = "block";
+                document.getElementById("passwordInput").classList.add("border-rose-500");
+            }
+        }
+        function closePasswordModal() {
+            document.getElementById("passwordModal").style.display = "none";
+            document.getElementById("passwordInput").value = "";
+            document.getElementById("passwordError").style.display = "none";
+            document.getElementById("passwordInput").classList.remove("border-rose-500");
+        }
+        function renderMagazinePages(items, type) {
+            const pages = chunkArray(items, 4);
+            let html = "";
+            pages.forEach((pageProducts, pageIndex) => {
+                let productsHtml = "";
+                pageProducts.forEach(product => {
+                    const imgSrc = productImages[product.id] || product.image;
+                    productsHtml += `
+                        <div class="group flex flex-col bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative hover:shadow-xl transition-all duration-300">
+                            <div class="absolute top-8 right-8 z-20 print:hidden opacity-0 group-hover:opacity-100 transition-opacity">
+                                <label class="cursor-pointer bg-white/90 p-2.5 rounded-full shadow-md hover:bg-[#F3F4F6] transition-colors border border-slate-200 flex items-center justify-center">
+                                    <input type="file" class="hidden" accept="image/*" onchange="handleImageUpload(${product.id}, this)" />
+                                    <span class="text-[#0A192F]">${icons.upload}</span>
+                                </label>
+                            </div>
+                            <div class="w-full aspect-[4/3] overflow-hidden bg-[#F3F4F6] rounded-2xl relative mb-6">
+                                <img src="${imgSrc}" alt="${product.name}" class="absolute inset-0 w-full h-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105" />
+                                <button class="absolute top-4 left-4 p-2.5 bg-white/80 backdrop-blur rounded-full text-slate-400 hover:text-rose-500 transition-colors shadow-sm">
+                                    <span class="text-rose-500">${icons.heart}</span>
+                                </button>
+                            </div>
+                            <div class="px-2 pb-2 text-right flex flex-col flex-1">
+                                <h3 class="text-xl font-bold text-[#0A192F] mb-3 line-clamp-2 leading-snug" style="font-family: serif;">${product.name}</h3>
+                                <p class="text-sm text-slate-500 line-clamp-2 mb-6 leading-relaxed flex-1">${product.desc}</p>
+                                <div class="flex flex-col gap-4 mt-auto pt-4 border-t border-slate-50">
+                                    <div class="flex items-center justify-between flex-row-reverse">
+                                        <div class="flex items-center gap-1.5 bg-slate-50 px-3 py-1.5 rounded-full">
+                                            <span class="text-emerald-500">${icons.check}</span>
+                                            <span class="text-xs font-bold text-slate-600">ينصح به</span>
+                                        </div>
+                                    </div>
+                                    <a href="${product.link}" target="_blank" rel="noopener noreferrer" class="w-full bg-[#0A192F] text-white py-3.5 rounded-xl flex items-center justify-center gap-2 hover:bg-[#1a2d52] transition-colors shadow-sm group/btn print:hidden">
+                                        <span class="font-bold">شراء المنتج</span>
+                                        <span class="group-hover/btn:scale-110 transition-transform">${icons.shoppingCart}</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+                let headerHtml = "";
+                if (pageIndex === 0) {
+                    let title = type === "health" ? "المنتجات المختارة" : type === "elderly" ? "منتجات بر الوالدين" : "قسم سيارات مهمة";
+                    let noticeHtml = "";
+                    if (type === "health") {
+                        noticeHtml = `
+                            <div class="bg-white border-2 border-rose-100 rounded-2xl p-6 shadow-sm mb-8 text-right text-[#0A192F]">
+                                <h3 class="text-xl font-bold mb-4 text-rose-700 flex items-center gap-2">
+                                    <span>📌</span> تنبيهات وملاحظات هامة قبل الطلب
+                                </h3>
+                                <p class="mb-4 text-slate-600 font-medium">عزيزنا العميل، يرجى مراجعة النقاط التالية بعناية لضمان تجربة تسوق وشحن سلسة وناجحة:</p>
+                                <ul class="space-y-4 text-slate-700">
+                                    <li class="flex gap-3">
+                                        <span class="text-xl">📦</span>
+                                        <div>
+                                            <strong class="block text-rose-800 mb-1">خيار التغليف والشحن:</strong>
+                                            لضمان وصول الشحنة بنجاح وبدون معوقات إلى بعض الدول، قد يلزمك تفعيل خيار (تغليف كهدية) عند إتمام الطلب، بتكلفة إضافية قدرها 3.99 دولار.
+                                        </div>
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="text-xl">⚖️</span>
+                                        <div>
+                                            <strong class="block text-rose-800 mb-1">الأنظمة والقوانين المحلية:</strong>
+                                            يرجى التأكد من أن المنتج مسموح باستيراده واستخدامه بالكامل وفقاً للأنظمة والقوانين السارية في دولتك قبل الشراء.
+                                        </div>
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="text-xl">💡</span>
+                                        <div>
+                                            <strong class="block text-rose-800 mb-1">نصيحة للاستخدام الأمثل:</strong>
+                                            لضمان أعلى درجات الراحة والحفاظ على جودة مادة السيليكون، يُنصح بشدة باستخدام مزلق مائي متوافق معها تماماً أثناء الاستخدام.
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        `;
+                    }
+                    headerHtml = `
+                        <div class="mb-10 avoid-page-break">
+                            <div class="text-center mb-8">
+                                <h2 class="text-3xl md:text-4xl font-black text-[#0A192F] mb-4 tracking-wide uppercase" style="font-family: serif;">${title}</h2>
+                                <div class="h-px bg-[#D4AF37] w-24 mx-auto mb-4"></div>
+                            </div>
+                            ${noticeHtml}
+                        </div>
+                    `;
+                }
+                html += `
+                    <section class="py-12 px-6 bg-[#FFFFF0] force-page-break border-b border-slate-200 flex flex-col justify-center" style="min-height: 29.7cm;">
+                        <div class="max-w-[1000px] w-full mx-auto flex flex-col h-full">
+                            ${headerHtml}
+                            <div class="flex-1 flex flex-col justify-center">
+                                <div class="grid grid-cols-1 ${pageProducts.length === 3 ? "md:grid-cols-3" : "md:grid-cols-2"} gap-8 avoid-page-break">
+                                    ${productsHtml}
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                `;
+            });
+            return html;
+        }
+        window.render = function() {
+            const app = document.getElementById("app");
+            let content = "";
+            content += `
+                <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200 shadow-sm print:hidden">
+                    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                        <div class="font-serif font-black text-2xl text-[#0A192F] tracking-widest" dir="ltr">
+                            CH-FILTER
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <button onclick="setTab('home')" class="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold transition-all ${activeTab === 'home' ? 'bg-[#0A192F] text-white shadow-lg' : 'text-slate-700 bg-white hover:bg-slate-50 border border-slate-200'}">
+                                ${icons.home} <span>الرئيسية</span>
+                            </button>
+                            <button onclick="setTab('health')" class="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold transition-all border-2 ${activeTab === 'health' ? 'bg-rose-500 text-white border-rose-500 shadow-rose-200 shadow-lg' : 'bg-rose-50 text-rose-700 border-rose-200 hover:bg-rose-100'}">
+                                <span class="${activeTab === 'health' ? 'text-white' : 'text-rose-500'}">${icons.heart}</span> <span>الصحة والتوافق</span>
+                            </button>
+                            <button onclick="setTab('elderly')" class="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold transition-all border-2 ${activeTab === 'elderly' ? 'bg-emerald-600 text-white border-emerald-600 shadow-emerald-200 shadow-lg' : 'bg-emerald-50 text-emerald-800 border-emerald-200 hover:bg-emerald-100'}">
+                                <span class="${activeTab === 'elderly' ? 'text-white' : 'text-emerald-600'}">${icons.shield}</span> <span>بر الوالدين</span>
+                            </button>
+                            <button onclick="setTab('cars')" class="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold transition-all border-2 ${activeTab === 'cars' ? 'bg-blue-600 text-white border-blue-600 shadow-blue-200 shadow-lg' : 'bg-blue-50 text-blue-800 border-blue-200 hover:bg-blue-100'}">
+                                <span class="${activeTab === 'cars' ? 'text-white' : 'text-blue-600'}">${icons.car}</span> <span>قسم سيارات</span>
+                            </button>
+                        </div>
+                    </div>
+                </nav>
+            `;
+            content += `
+                <div id="passwordModal" class="fixed inset-0 z-[100] items-center justify-center p-4 sm:p-6 bg-[#0A192F]/60 backdrop-blur-xl print:hidden" style="display: none;" onclick="closePasswordModal()">
+                    <div class="bg-white rounded-3xl w-full max-w-md p-8 shadow-2xl relative text-center" onclick="event.stopPropagation()" dir="rtl">
+                        <button onclick="closePasswordModal()" class="absolute top-4 left-4 p-2 rounded-full hover:bg-slate-100 transition-colors">
+                            <span class="text-slate-500">${icons.x}</span>
+                        </button>
+                        <div class="w-16 h-16 bg-[#F3F4F6] rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="text-[#D4AF37] scale-150">${icons.heart}</span>
+                        </div>
+                        <h3 class="font-bold text-2xl text-[#0A192F] mb-2" style="font-family: serif;">قسم الصحة والتوافق الزوجي</h3>
+                        <p class="text-slate-500 mb-8">الرجاء إدخال الرقم السري للوصول إلى هذا القسم.</p>
+                        <form onsubmit="submitPassword(event)" class="flex flex-col gap-4">
+                            <div>
+                                <input type="password" id="passwordInput" placeholder="الرقم السري" oninput="document.getElementById('passwordError').style.display = 'none'; this.classList.remove('border-rose-500')" class="w-full px-5 py-4 bg-[#F3F4F6] rounded-xl border border-transparent focus:border-[#D4AF37] outline-none transition-all text-center text-xl tracking-widest" autofocus />
+                                <p id="passwordError" class="text-rose-500 text-sm mt-2 font-medium" style="display: none;">الرقم السري غير صحيح</p>
+                            </div>
+                            <button type="submit" class="w-full bg-[#0A192F] text-white py-4 rounded-xl font-bold hover:bg-[#1a2d52] transition-colors mt-2 text-lg">دخول</button>
+                        </form>
+                    </div>
+                </div>
+            `;
+            if (activeTab === "home") {
+                content += `
+                    <div class="flex-1 flex flex-col bg-[#FFFFF0] print:hidden">
+                        <header class="relative bg-[#0A192F] text-white overflow-hidden py-24 px-6 rounded-b-[3rem] shadow-xl">
+                            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+                            <div class="max-w-4xl mx-auto text-center relative z-10">
+                                <h1 class="text-5xl md:text-7xl font-black mb-8 leading-tight tracking-tight" style="font-family: serif;">مجلة الصحة<br/><span class="text-[#D4AF37]">والتوافق الزوجي</span></h1>
+                                <p class="text-xl md:text-2xl text-slate-300 mb-12 max-w-2xl mx-auto leading-relaxed">دليلك الموثوق لاختيارات آمنة، مبتكرة، ومثبتة الفعالية لحياة أكثر راحة وسعادة.</p>
+                                <button onclick="setTab('health')" class="bg-[#D4AF37] text-white px-10 py-5 rounded-full font-bold text-xl hover:bg-amber-400 hover:scale-105 transition-all shadow-xl shadow-amber-900/20">تصفح المجلة ا

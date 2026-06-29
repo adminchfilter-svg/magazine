@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: "Segoe UI", "Traditional Arabic", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+.avoid-page-break {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
+
+.force-page-break {
+  page-break-before: always !important;
+  break-before: always !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  page-break-after: avoid !important;
+  break-after: avoid !important;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 2.5cm;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+  
+  html, body {
+    background-color: white !important;
+    font-size: 14px !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-size: 18px !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+    margin-bottom: 10px !important;
+  }
+
+  p, span, li, a {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+  }
+
+  img {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    max-width: 100% !important;
+  }
+
+  /* Prevent elements like cards from breaking */
+  .product-card, .avoid-page-break {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    margin-bottom: 20px !important;
+  }
+
+  .print\:block {
+    display: block !important;
+  }
+
+  /* Hide elements with print:hidden */
+  .print\:hidden {
+    display: none !important;
+  }
+
+  .print\:block {
+    display: block !important;
+  }
+
+  /* Export Mode Styles */
+  .exporting-mode .section-magazine {
+    display: block !important;
+  }
+}
+
+.section-magazine {
+  display: none;
+}
+
+.section-magazine.active {
+  display: block;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.exporting-mode .section-magazine {
+  display: block !important;
+}
+

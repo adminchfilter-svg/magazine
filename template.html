@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CH-FILTER Magazine</title>
+    <style>
+        ${styles}
+        @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+        body { font-family: "Inter", sans-serif; background-color: #FFFFF0; margin: 0; padding: 0; }
+        .page { display: none; }
+        .active-page { display: block; }
+    </style>
+</head>
+<body class="bg-[#FFFFF0] min-h-screen flex flex-col font-sans">
+    <div id="app"></div>
+    <script>
+        const encryptedProducts = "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HBR2Eg9zAQ9uCBcSaxR2Eg9wBQ9uCRdrEhR2Ew8Jcw9uCRdrExQAGg91Cw8ScBduExQKHw91Cw8SBxduEhRzbg8DAg9uCRdraxR2Eg9zAw9uCRdoHRR2Ew8Jcw9uCRdrEhR2Ew8JcA9uCRdrHRQAGg91Cw8ScBduEhRzbA91Cw8SCRduExQKHw8DAg9uCBcSHhR2Ew8JAw9uCRdraxR2Eg9zAw9uCRdrExQAGg91Cw8SBBduExQKHA91Cg9rBhduEhRwGQ91Cg9rCRduEhRzEw91Cg8SchcYGhR2Ew8JCg9uCBcSaxR2Eg9zAQ9uCRdrHRR2Eg9zCw9uCRdrbBQAGg91Cg9oCBduExQKHg91Cw8SCBcYGhR2Eg9wcw9uCRdraRR2Eg9zAw9uCRdrEhR2Eg9wCw8YARduEhRzGQ91Cw8SAhduEhRzaA91Cg9oABcYGhR2Eg9zAw9uCRdrHRR2Eg9wdg9uCRdrExQAGg91Cw8SCRduEhRwGQ91Cw8SBRduEhRzHQ91Cg9oAhduEhRzEw91Cg8SchcYGhR2Ew8JBw9uCRdoExQAGg91Cg9oAhduExQKHQ91Cw8SCRduExQKHg91Cg9rCBcYGhR2Eg9wBQ9uCBcSHhR2Eg9zcw9uCRdoGRR2Ew8JBg8YARduExQKEg91Cg9oCBduEhRzbA91Cw8SBBcYGhR2Eg9wcw9uCRdoGxR2Ew8JAQ8YARduEhRzGA91Cg9rcxduEhRzHQ91Cg9oABcYGhR2Ew8JBg9uCRdoGBR2Eg9wcQ9uCRdrEx8XGBgUBW4PBHY=";
+        const decryptProducts = (key) => {
+            try {
+                const text = atob(encryptedProducts);
+                let result = '';
+                for(let i=0; i<text.length; i++) {
+                    result += String.fromCharCode(text.charCodeAt(i) ^ key.charCodeAt(i % key.length));
+                }
+                return JSON.parse(decodeURIComponent(result));
+            } catch (e) {
+                return [];
+            }
+        };
+        let products = [];
+        const elderlyProducts = ${JSON.stringify(elderlyProducts)};
+        const carProducts = ${JSON.stringify(carProducts)};
+        const icons = {
+            home: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>',
+            heart: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
+            shield: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>',
+            car: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>',
+            download: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>',
+            share: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>',
+            shoppingCart: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>',
+            check: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>',
+            upload: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>',
+            x: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>'
+        };
+        let activeTab = "home";
+        let productImages = ${JSON.stringify(productImages)};
+        
+        function chunkArray(arr, size) {
+            const chunked = [];
+            for (let i = 0; i < arr.length; i += size) {
+                chunked.push(arr.slice(i, i + size));
+            }
+            return chunked;
+        }
+        function handleImageUpload(id, input) {
+            const file = input.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    productImages[id] = e.target.result;
+                    render();
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+        function exportPDF() {
+            window.print();
+        }
+        function exportHTML() {
+            alert("هذا هو الملف المصدر بالفعل!");
+        }
+        function share() {
+            if (navigator.share) {
+                navigator.share({
+                    title: "مجلة CH-FILTER",
+                    text: "دليلك لاختيارات آمنة، مبتكرة، ومثبتة الفعالية",
+                    url: window.location.href,
+                }).catch(console.error);
+            } else {
+                alert("عذراً، متصفحك لا يدعم خاصية المشاركة المباشرة.");
+            }
+        }
+        function setTab(tab) {
+            if (tab === "health") {
+                document.getElementById("passwordModal").style.display = "flex";
+            } else {
+                activeTab = tab;
+                render();
+            }
+        }
+        function submitPassword(e) {
+            e.preventDefault();
+            const val = document.getElementById("passwordInput").value;
+            if (val === "*12*") {
+                products = decryptProducts(val);
+                activeTab = "health";
+                closePasswordModal();
+                render();
+            } else {
+                document.getElementById("passwordError").style.display = "block";
+                document.getElementById("passwordInput").classList.add("border-rose-500");
+            }
+        }
+        function closePasswordModal() {
+            document.getElementById("passwordModal").style.display = "none";
+            document.getElementById("passwordInput").value = "";
+            document.getElementById("passwordError").style.display = "none";
+            document.getElementById("passwordInput").classList.remove("border-rose-500");
+        }
+        function renderMagazinePages(items, type) {
+            const pages = chunkArray(items, 4);
+            let html = "";
+            pages.forEach((pageProducts, pageIndex) => {
+                let productsHtml = "";
+                pageProducts.forEach(product => {
+                    const imgSrc = productImages[product.id] || product.image;
+                    productsHtml += \`
+                        <div class="group flex flex-col bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative hover:shadow-xl transition-all duration-300">
+                            <div class="absolute top-8 right-8 z-20 print:hidden opacity-0 group-hover:opacity-100 transition-opacity">
+                                <label class="cursor-pointer bg-white/90 p-2.5 rounded-full shadow-md hover:bg-[#F3F4F6] transition-colors border border-slate-200 flex items-center justify-center">
+                                    <input type="file" class="hidden" accept="image/*" onchange="handleImageUpload(\${product.id}, this)" />
+                                    <span class="text-[#0A192F]">\${icons.upload}</span>
+                                </label>
+                            </div>
+                            <div class="w-full aspect-[4/3] overflow-hidden bg-[#F3F4F6] rounded-2xl relative mb-6">
+                                <img src="\${imgSrc}" alt="\${product.name}" class="absolute inset-0 w-full h-full object-cover mix-blend-multiply transition-transform duration-700 group-hover:scale-105" />
+                                <button class="absolute top-4 left-4 p-2.5 bg-white/80 backdrop-blur rounded-full text-slate-400 hover:text-rose-500 transition-colors shadow-sm">
+                                    <span class="text-rose-500">\${icons.heart}</span>
+                                </button>
+                            </div>
+                            <div class="px-2 pb-2 text-right flex flex-col flex-1">
+                                <h3 class="text-xl font-bold text-[#0A192F] mb-3 line-clamp-2 leading-snug" style="font-family: serif;">\${product.name}</h3>
+                                <p class="text-sm text-slate-500 line-clamp-2 mb-6 leading-relaxed flex-1">\${product.desc}</p>
+                                <div class="flex flex-col gap-4 mt-auto pt-4 border-t border-slate-50">
+                                    <div class="flex items-center justify-between flex-row-reverse">
+                                        <div class="flex items-center gap-1.5 bg-slate-50 px-3 py-1.5 rounded-full">
+                                            <span class="text-emerald-500">\${icons.check}</span>
+                                            <span class="text-xs font-bold text-slate-600">ينصح به</span>
+                                        </div>
+                                    </div>
+                                    <a href="\${product.link}" target="_blank" rel="noopener noreferrer" class="w-full bg-[#0A192F] text-white py-3.5 rounded-xl flex items-center justify-center gap-2 hover:bg-[#1a2d52] transition-colors shadow-sm group/btn print:hidden">
+                                        <span class="font-bold">شراء المنتج</span>
+                                        <span class="group-hover/btn:scale-110 transition-transform">\${icons.shoppingCart}</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    \`;
+                });
+                let headerHtml = "";
+                if (pageIndex === 0) {
+                    let title = type === "health" ? "المنتجات المختارة" : type === "elderly" ? "منتجات بر الوالدين" : "قسم سيارات مهمة";
+                    let noticeHtml = "";
+                    if (type === "health") {
+                        noticeHtml = \`
+                            <div class="bg-white border-2 border-rose-100 rounded-2xl p-6 shadow-sm mb-8 text-right text-[#0A192F]">
+                                <h3 class="text-xl font-bold mb-4 text-rose-700 flex items-center gap-2">
+                                    <span>📌</span> تنبيهات وملاحظات هامة قبل الطلب
+                                </h3>
+                                <p class="mb-4 text-slate-600 font-medium">عزيزنا العميل، يرجى مراجعة النقاط التالية بعناية لضمان تجربة تسوق وشحن سلسة وناجحة:</p>
+                                <ul class="space-y-4 text-slate-700">
+                                    <li class="flex gap-3">
+                                        <span class="text-xl">📦</span>
+                                        <div>
+                                            <strong class="block text-rose-800 mb-1">خيار التغليف والشحن:</strong>
+                                            لضمان وصول الشحنة بنجاح وبدون معوقات إلى بعض الدول، قد يلزمك تفعيل خيار (تغليف كهدية) عند إتمام الطلب، بتكلفة إضافية قدرها 3.99 دولار.
+                                        </div>
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="text-xl">⚖️</span>
+                                        <div>
+                                            <strong class="block text-rose-800 mb-1">الأنظمة والقوانين المحلية:</strong>
+                                            يرجى التأكد من أن المنتج مسموح باستيراده واستخدامه بالكامل وفقاً للأنظمة والقوانين السارية في دولتك قبل الشراء.
+                                        </div>
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="text-xl">💡</span>
+                                        <div>
+                                            <strong class="block text-rose-800 mb-1">نصيحة للاستخدام الأمثل:</strong>
+                                            لضمان أعلى درجات الراحة والحفاظ على جودة مادة السيليكون، يُنصح بشدة باستخدام مزلق مائي متوافق معها تماماً أثناء الاستخدام.
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        \`;
+                    }
+                    headerHtml = \`
+                        <div class="mb-10 avoid-page-break">
+                            <div class="text-center mb-8">
+                                <h2 class="text-3xl md:text-4xl font-black text-[#0A192F] mb-4 tracking-wide uppercase" style="font-family: serif;">\${title}</h2>
+                                <div class="h-px bg-[#D4AF37] w-24 mx-auto mb-4"></div>
+                            </div>
+                            \${noticeHtml}
+                        </div>
+                    \`;
+                }
+                html += \`
+                    <section class="py-12 px-6 bg-[#FFFFF0] force-page-break border-b border-slate-200 flex flex-col justify-center" style="min-height: 29.7cm;">
+                        <div class="max-w-[1000px] w-full mx-auto flex flex-col h-full">
+                            \${headerHtml}
+                            <div class="flex-1 flex flex-col justify-center">
+                                <div class="grid grid-cols-1 \${pageProducts.length === 3 ? "md:grid-cols-3" : "md:grid-cols-2"} gap-8 avoid-page-break">
+                                    \${productsHtml}
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                \`;
+            });
+            return html;
+        }
+        window.render = function() {
+            const app = document.getElementById("app");
+            let content = "";
+            content += \`
+                <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200 shadow-sm print:hidden" dir="rtl">
+                    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                        <div class="font-serif font-black text-2xl text-[#0A192F] tracking-widest" dir="ltr">
+                            CH-FILTER
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <button onclick="setTab('home')" class="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold transition-all \${activeTab === 'home' ? 'bg-[#0A192F] text-white shadow-lg' : 'text-slate-700 bg-white hover:bg-slate-50 border border-slate-200'}">
+                                \${icons.home} <span class="hidden md:inline">الرئيسية</span>
+                            </button>
+                            <button onclick="setTab('health')" class="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold transition-all border-2 \${activeTab === 'health' ? 'bg-rose-500 text-white border-rose-500 shadow-rose-200 shadow-lg' : 'bg-rose-50 text-rose-700 border-rose-200 hover:bg-rose-100'}">
+                                <span class="\${activeTab === 'health' ? 'text-white' : 'text-rose-500'}">\${icons.heart}</span> <span class="hidden md:inline">الصحة والتوافق</span>
+                            </button>
+                            <button onclick="setTab('elderly')" class="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold transition-all border-2 \${activeTab === 'elderly' ? 'bg-emerald-600 text-white border-emerald-600 shadow-emerald-200 shadow-lg' : 'bg-emerald-50 text-emerald-800 border-emerald-200 hover:bg-emerald-100'}">
+                                <span class="\${activeTab === 'elderly' ? 'text-white' : 'text-emerald-600'}">\${icons.shield}</span> <span class="hidden md:inline">بر الوالدين</span>
+                            </button>
+                            <button onclick="setTab('cars')" class="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold transition-all border-2 \${activeTab === 'cars' ? 'bg-blue-600 text-white border-blue-600 shadow-blue-200 shadow-lg' : 'bg-blue-50 text-blue-800 border-blue-200 hover:bg-blue-100'}">
+                                <span class="\${activeTab === 'cars' ? 'text-white' : 'text-blue-600'}">\${icons.car}</span> <span class="hidden md:inline">قسم سيارات</span>
+                            </button>
+                        </div>
+                    </div>
+                </nav>
+            \`;
+            content += \`
+                <div id="passwordModal" class="fixed inset-0 z-[100] items-center justify-center p-4 sm:p-6 bg-[#0A192F]/60 backdrop-blur-xl print:hidden" style="display: none;" onclick="closePasswordModal()">
+                    <div class="bg-white rounded-3xl w-full max-w-md p-8 shadow-2xl relative text-center" onclick="event.stopPropagation()" dir="rtl">
+                        <button onclick="closePasswordModal()" class="absolute top-4 left-4 p-2 rounded-full hover:bg-slate-100 transition-colors">
+                            <span class="text-slate-500">\${icons.x}</span>
+                        </button>
+                        <div class="w-16 h-16 bg-[#F3F4F6] rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="text-[#D4AF37] scale-150">\${icons.heart}</span>
+                        </div>
+                        <h3 class="font-bold text-2xl text-[#0A192F] mb-2" style="font-family: serif;">قسم الصحة والتوافق الزوجي</h3>
+                        <p class="text-slate-500 mb-8">الرجاء إدخال الرقم السري للوصول إلى هذا القسم.</p>
+                        <form onsubmit="submitPassword(event)" class="flex flex-col gap-4">
+                            <div>
+                                <input type="password" id="passwordInput" placeholder="الرقم السري" oninput="document.getElementById('passwordError').style.display = 'none'; this.classList.remove('border-rose-500')" class="w-full px-5 py-4 bg-[#F3F4F6] rounded-xl border border-transparent focus:border-[#D4AF37] outline-none transition-all text-center text-xl tracking-widest" autofocus />
+                                <p id="passwordError" class="text-rose-500 text-sm mt-2 font-medium" style="display: none;">الرقم السري غير صحيح</p>
+                            </div>
+                            <button type="submit" class="w-full bg-[#0A192F] text-white py-4 rounded-xl font-bold hover:bg-[#1a2d52] transition-colors mt-2 text-lg">دخول</button>
+                        </form>
+                    </div>
+                </div>
+            \`;
+            if (activeTab === "home") {
+                content += \`
+                    <div class="flex-1 flex flex-col bg-[#FFFFF0] print:hidden">
+                        <header class="relative bg-[#0A192F] text-white overflow-hidden py-24 px-6 rounded-b-[3rem] shadow-xl">
+                            <div class="max-w-4xl mx-auto text-center relative z-10">
+                                <h1 class="text-5xl md:text-7xl font-black mb-8 leading-tight tracking-tight" style="font-family: serif;">مجلة الصحة<br/><span class="text-[#D4AF37]">والتوافق الزوجي</span></h1>
+                                <p class="text-xl md:text-2xl text-slate-300 mb-12 max-w-2xl mx-auto leading-relaxed">دليلك الموثوق لاختيارات آمنة، مبتكرة، ومثبتة الفعالية لحياة أكثر راحة وسعادة.</p>
+                                <button onclick="setTab('health')" class="bg-[#D4AF37] text-white px-10 py-5 rounded-full font-bold text-xl hover:bg-amber-400 hover:scale-105 transition-all shadow-xl shadow-amber-900/20">تصفح المجلة الآن</button>
+                            </div>
+                        </header>
+                        <section class="py-24 px-6 max-w-5xl mx-auto w-full text-center">
+                            <h2 class="text-3xl font-black text-[#0A192F] mb-12" style="font-family: serif;">لماذا تختار منتجاتنا؟</h2>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col items-center">
+                                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mb-6 scale-150">\${icons.shield}</div>
+                                    <h3 class="text-xl font-bold text-[#0A192F] mb-4">جودة موثوقة</h3>
+                                    <p class="text-slate-500 leading-relaxed">جميع المنتجات مختارة بعناية فائقة لضمان أعلى معايير الجودة والأمان.</p>
+                                </div>
+                                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col items-center">
+                                    <div class="w-16 h-16 bg-amber-50 text-amber-600 rounded-full flex items-center justify-center mb-6 scale-150">\${icons.heart}</div>
+                                    <h3 class="text-xl font-bold text-[#0A192F] mb-4">تصميم مريح</h3>
+                                    <p class="text-slate-500 leading-relaxed">نركز على المنتجات التي توفر أقصى درجات الراحة وسهولة الاستخدام.</p>
+                                </div>
+                                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col items-center">
+                                    <div class="w-16 h-16 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mb-6 scale-150">\${icons.check}</div>
+                                    <h3 class="text-xl font-bold text-[#0A192F] mb-4">نتائج مضمونة</h3>
+                                    <p class="text-slate-500 leading-relaxed">خيارات مجربة ومثبتة الفعالية لتحسين جودة حياتك اليومية.</p>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                \`;
+            } else {
+                let items = [];
+                if (activeTab === "health") items = products;
+                if (activeTab === "elderly") items = elderlyProducts;
+                if (activeTab === "cars") items = carProducts;
+                content += renderMagazinePages(items, activeTab);
+                content += \`
+                    <div class="w-full bg-[#0A192F] px-6 py-6 flex flex-col sm:flex-row items-center justify-center gap-6 print:hidden">
+                        <button onclick="exportPDF()" class="w-full sm:w-auto bg-[#D4AF37] text-white px-10 py-4 rounded-full shadow-lg hover:bg-amber-400 hover:scale-105 transition-all flex items-center justify-center gap-4 font-bold text-lg" title="تصدير المجلة كملف PDF عالي الجودة">
+                            \${icons.download} <span>Export (PDF)</span>
+                        </button>
+                        <button onclick="exportHTML()" class="w-full sm:w-auto bg-emerald-600 text-white px-10 py-4 rounded-full shadow-lg hover:bg-emerald-500 hover:scale-105 transition-all flex items-center justify-center gap-4 font-bold text-lg" title="تصدير المجلة كملف HTML كامل يعمل بدون إنترنت">
+                            \${icons.download} <span>Export (HTML)</span>
+                        </button>
+                        <button onclick="share()" class="w-full sm:w-auto bg-white text-[#0A192F] px-10 py-4 rounded-full shadow-lg border border-slate-200 hover:bg-slate-50 hover:scale-105 transition-all flex items-center justify-center gap-4 font-bold text-lg">
+                            \${icons.share} <span>Share</span>
+                        </button>
+                    </div>
+                \`;
+            }
+            content += \`
+                <footer class="bg-white py-16 px-6 border-t border-slate-200 text-center avoid-page-break mt-auto">
+                    <p class="text-slate-500 text-lg md:text-xl font-medium mb-4">CH-Filter © 2026. جميع الحقوق محفوظة.</p>
+                    <p class="text-slate-400 text-sm md:text-base max-w-xl mx-auto leading-relaxed">
+                        نحن نلتزم باختيار المنتجات الأفضل لك. قد نربح عمولة عند التسوق عبر الروابط المذكورة في المجلة.
+                    </p>
+                </footer>
+            \`;
+            app.innerHTML = content;
+        }
+        window.render();
+    </script>
+</body>
+</html>
